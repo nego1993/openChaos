@@ -9,7 +9,7 @@ services:
       - ./painel-controle:/var/www/html
     environment:
       DB_CONNECTION: pgsql
-      DB_HOST: pgsql_db   # corrigido (não pode ser localhost)
+      DB_HOST: pgsql_db
       DB_PORT: 5432
       DB_DATABASE: ${DB_DATABASE}
       DB_USERNAME: ${DB_USERNAME}

@@ -70,7 +70,7 @@ docker-compose up -d
 ```
 
 4. **Acesse a aplicação**
-- Painel de Controle: http://julio.localhost
+- Painel de Controle: http://chaos.local
 - Grafana: http://localhost:3000 (admin/admin)
 - Prometheus: http://localhost:9090
 - RabbitMQ: http://localhost:15672 (admin/admin)
@@ -204,7 +204,7 @@ docker-compose up -d
 ```
 
 4. **Access the application**
-- Control Panel: http://julio.localhost
+- Control Panel: http://chaos.local
 - Grafana: http://localhost:3000 (admin/admin)
 - Prometheus: http://localhost:9090
 - RabbitMQ: http://localhost:15672 (admin/admin)
